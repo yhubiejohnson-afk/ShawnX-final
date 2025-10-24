@@ -1,0 +1,13 @@
+{
+  "name": "shawnx-server",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build-client": "cd ../client && npm install && npm run build && rm -rf ../server/client && mv build ../server/client"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "path": "^0.12.7"
+  }
+}
